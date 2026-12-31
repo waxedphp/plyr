@@ -15,6 +15,6 @@
         }
     ],
     "require": {
-      "waxedphp/waxedphp":"^0.3.0"
+      "waxedphp/waxedphp":"^0.3.28"
     }
 }
