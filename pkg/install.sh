@@ -1,3 +1,3 @@
 #!/bin/bash
 
-npm install plyr
+npm install --save-exact plyr@3.8.5

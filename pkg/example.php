@@ -2,7 +2,8 @@
 return [
 'payload1' =>
   [
-    'value' => null
+    'config' => [
+      'volume' => 0.5,
+    ],
   ],
 ];
-
